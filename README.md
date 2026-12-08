@@ -62,6 +62,7 @@ Neutral operational status records (kept for historical link resolution and ship
 
 ## Transparency Tools & Calculators
 
+- **[Shopping Agent Link Converter](https://qcradar.com/link-converter)** — Strip referral parameters to clean raw Weidian/Taobao/1688 URLs, convert across 40+ agents (including legacy Pandabuy recovery), and bulk-export CSV.
 - **[QCRadar QC Photo Finder](https://qcradar.com/qc)** — Search community-indexed warehouse inspection (QC) photos by Taobao, Weidian, 1688, or shopping-agent link with preserved original agent watermarks.
 - **[International Shipping Cost Estimator](https://qcradar.com/shipping-cost)** — Compare real carrier quotes across 11 destination countries (`US`, `GB`, `DE`, `FR`, `IT`, `ES`, `NL`, `BE`, `PL`, `CA`, `SA`) and weight buckets.
 - **[Total Landed Cost & FX Markup Comparison](https://qcradar.com/cheapest-shopping-agent)** — Side-by-side comparison combining recharge FX spreads, service fees, and freight rates.
