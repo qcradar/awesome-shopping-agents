@@ -69,6 +69,7 @@ Neutral operational status records (kept for historical link resolution and ship
 - **[Agent Fulfillment Index](https://qcradar.com/agent-fulfillment)** — Rolling 20-day post-purchase QC turnaround rates and P50/P80 lead times.
 - **[Active Agent Coupons](https://qcradar.com/coupons)** — Verified new-user shipping voucher packs.
 - **[Cross-Border Parcel Tracker](https://qcradar.com/track)** — Multi-carrier parcel milestone lookup.
+- **[BuyCN Rates Widget](https://buycn.com/widget/calculator)** — Real-time China-origin shipping-rate calculator and public quote API, embeddable in one line; free, no login required. Self-serve docs: https://buycn.com/partners/tools
 
 ---
 
