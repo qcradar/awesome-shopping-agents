@@ -2,7 +2,7 @@
 
 A curated, vendor-neutral directory of cross-border Chinese marketplace shopping agents (Taobao, Tmall, Weidian, 1688), operational status notices, shipping estimators, open datasets, browser extensions, and developer tools.
 
-> **Verification & Transparency**: Operational status and recharge exchange-rate (FX) spreads are snapshots verified on **2026-12-08** against public read-only data published by [QCRadar](https://qcradar.com/). Always confirm live carrier quotes and fee schedules directly before placing orders.
+> **Verification & Transparency**: Operational status and recharge exchange-rate (FX) spreads are snapshots verified on **2026-12-20** against public read-only data published by [QCRadar](https://qcradar.com/). Always confirm live carrier quotes and fee schedules directly before placing orders.
 
 ## Contents
 
@@ -17,7 +17,7 @@ A curated, vendor-neutral directory of cross-border Chinese marketplace shopping
 
 ## Active Shopping Agents
 
-Selected active agents verified as accepting orders as of `2026-12-08` (grouped by public directory tier and observed FX recharge spread):
+Selected active agents verified as accepting orders as of `2026-12-20` (grouped by public directory tier and observed FX recharge spread):
 
 ### Tier 1 Platforms
 
@@ -30,10 +30,12 @@ Selected active agents verified as accepting orders as of `2026-12-08` (grouped 
 
 ### Tier 2 & Low-FX Emerging Agents
 
+- **[Boonbuy](https://qcradar.com/boonbuy-spreadsheet)** — Verified profile with live shipping snapshots and QC catalog (`FX +15.08%` observed spread).
+- **[GTBuy](https://qcradar.com/gtbuy-spreadsheet)** — Active shopping agent (`23.0%` 20-day QC turnaround, `P50 = 4 days`; `FX +12.13%` observed spread).
+- **[LoongBuy](https://qcradar.com/loongbuy-spreadsheet)** — Verified profile & fulfillment index archive reference (`FX +7.05%` observed spread).
 - **[Fansbuy](https://qcradar.com/fansbuy-spreadsheet)** — Low recharge FX markup (`+1.26%` observed spread).
 - **[HUBBUY](https://qcradar.com/hubbuy-spreadsheet)** — 300-day storage window (`FX +6.96%` observed spread).
 - **[FishGoo](https://qcradar.com/fishgoo-spreadsheet)** — Low FX spread (`+7.27%`) and competitive US/UK/SA weight-tier freight quotes.
-- **[LoloBuy](https://qcradar.com/lolobuy-spreadsheet)** — Competitive light-parcel UK/DE/PL quotes (`FX +8.26%` observed spread).
 - **[Fsbuy](https://qcradar.com/fsbuy-spreadsheet)** — Competitive light-parcel US/CA/SA quotes (`FX +8.31%` observed spread).
 - **[Lovegobuy](https://qcradar.com/lovegobuy-spreadsheet)** — Active QC feed (`FX +9.30%` observed spread).
 - **[MyCNBox](https://qcradar.com/mycnbox-spreadsheet)** — Multi-line shipping (`FX +10.19%` observed spread).
@@ -43,7 +45,7 @@ Selected active agents verified as accepting orders as of `2026-12-08` (grouped 
 - **[Hipobuy](https://qcradar.com/hipobuy-spreadsheet)** — Global parcel corridors (`FX +16.13%` observed spread).
 - **[iTaoBuy](https://qcradar.com/itaobuy-spreadsheet)** — Active shopping agent (`FX +18.10%` observed spread).
 
-Full directory of 30+ active agents: [qcradar.com/platforms](https://qcradar.com/platforms) · [qcradar.com/spreadsheet](https://qcradar.com/spreadsheet)
+Full directory of 30+ active agents: [qcradar.com/spreadsheet](https://qcradar.com/spreadsheet)
 
 ---
 
@@ -51,7 +53,7 @@ Full directory of 30+ active agents: [qcradar.com/platforms](https://qcradar.com
 
 Neutral operational status records (kept for historical link resolution and shipping/QC archival reference):
 
-- **LoongBuy** — Purchasing temporarily paused (`isPurchasable = false` as of `2026-12-04`) due to order fulfillment delays; informational archive remains at [qcradar.com/loongbuy-spreadsheet](https://qcradar.com/loongbuy-spreadsheet).
+- **LoloBuy** — Purchasing currently disabled (`isPurchasable = false` as of `2026-12-20`); historical profile remains at [qcradar.com/lolobuy-spreadsheet](https://qcradar.com/lolobuy-spreadsheet).
 - **Hoobuy** — Purchasing paused (`isPurchasable = false` as of `2026-12-07`); upstream host unreachable across global probes since `2026-11-04`.
 - **CNFans** — Inactive (`isPurchasable = false`); domain offline in DNS probes since late `2026-11`.
 - **TigBuy** — Inactive (`isPurchasable = false`); origin returning gateway errors in `2026-11`/`2026-12` checks.
@@ -62,6 +64,8 @@ Neutral operational status records (kept for historical link resolution and ship
 
 ## Transparency Tools & Calculators
 
+- **[Haul Planner & Volumetric Weight Calculator](https://qcradar.com/haul-planner)** — Multi-item parcel planner comparing actual vs. volumetric weight across 36 categories.
+- **[Verified Agent Spreadsheet Index](https://qcradar.github.io/agent-spreadsheet-directory.html)** — Open methodology index linking to verified agent profiles on QCRadar.
 - **[Shopping Agent Link Converter](https://qcradar.com/link-converter)** — Strip referral parameters to clean raw Weidian/Taobao/1688 URLs, convert across 40+ agents (including legacy Pandabuy recovery), and bulk-export CSV.
 - **[QCRadar QC Photo Finder](https://qcradar.com/qc)** — Search community-indexed warehouse inspection (QC) photos by Taobao, Weidian, 1688, or shopping-agent link with preserved original agent watermarks.
 - **[International Shipping Cost Estimator](https://qcradar.com/shipping-cost)** — Compare real carrier quotes across 11 destination countries (`US`, `GB`, `DE`, `FR`, `IT`, `ES`, `NL`, `BE`, `PL`, `CA`, `SA`) and weight buckets.
