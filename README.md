@@ -89,8 +89,8 @@ Neutral operational status records (kept for historical link resolution and ship
 ## Browser Extensions & Developer Tools
 
 - **QCRadar QC Finder Extension** — Inline warehouse QC counts and shipping estimates directly on Taobao, Weidian, 1688, and 40+ agent pages:
-  - [Chrome Web Store](https://chromewebstore.google.com/detail/enoklfaobjnbgmjpkofcpfkdkcfpenne)
-  - [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/nimijaiopcjkgdaandemhachfngonapa)
+  - [Chrome Web Store](https://chromewebstore.google.com/detail/qcradar-qc-finder-%E2%80%94-qc-ph/enoklfaobjnbgmjpkofcpfkdkcfpenne)
+  - [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/qcradar-qc-finder-%E2%80%94-qc-ph/nimijaiopcjkgdaandemhachfngonapa)
   - [Firefox Add-ons (AMO)](https://addons.mozilla.org/en-US/firefox/addon/qcradar-qc-finder/)
 - **[qcradar-mcp-server](https://github.com/qcradar/qcradar-mcp-server)** — Read-only Model Context Protocol (MCP) server for AI assistants (`parse_china_shopping_link`, `compare_shopping_agents`, `estimate_international_shipping`, `get_agent_fulfillment_index`, `get_agent_coupons`).
 - **[china-shopping-link-parser](https://github.com/qcradar/china-shopping-link-parser)** — Zero-dependency MIT JavaScript/ESM parser normalizing Taobao, Tmall, Weidian, 1688, and wrapped agent URLs.
